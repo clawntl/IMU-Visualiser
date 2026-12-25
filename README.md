@@ -147,3 +147,7 @@ pyinstaller imuviz.spec --noconfirm
 ```
 
 The result is in `dist/`.
+
+## Licence
+
+[AGPL-3.0](LICENSE)
